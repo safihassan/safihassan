@@ -1,6 +1,6 @@
 # Hassan Safi
 
-I'm 17, based in Hamburg, currently finishing school (Abitur) and aiming for a dual degree. I'm interested in the space where business meets technology, building clean web interfaces and making information easier to understand.
+I'm 18, based in Hamburg, currently finishing school (Abitur) and aiming for a dual degree. I'm interested in the space where business meets technology, building clean web interfaces and making information easier to understand.
 
 **Tools I work with:** Python, HTML, CSS, LaTeX, Framer, and AI-assisted development workflows.
 
